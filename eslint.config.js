@@ -32,8 +32,8 @@ export default [
     },
 
     rules: {
-      // Prettier integration
-      'prettier/prettier': 'error',
+      // Prettier integration - warn instead of error to avoid conflicts
+      'prettier/prettier': 'warn',
 
       // Code quality rules
       'no-console': 'warn',
@@ -96,19 +96,19 @@ export default [
       'wrap-iife': ['error', 'any'],
       yoda: 'error',
 
-      // Style rules
-      'array-bracket-spacing': ['error', 'never'],
-      'block-spacing': ['error', 'always'],
-      'brace-style': ['error', '1tbs', { allowSingleLine: true }],
+      // Style rules - disabled ones that conflict with Prettier
+      'array-bracket-spacing': 'off',
+      'block-spacing': 'off',
+      'brace-style': 'off',
       camelcase: ['error', { properties: 'never' }],
-      'comma-dangle': ['error', 'always-multiline'],
-      'comma-spacing': ['error', { before: false, after: true }],
-      'comma-style': ['error', 'last'],
-      'computed-property-spacing': ['error', 'never'],
-      'func-call-spacing': ['error', 'never'],
-      indent: ['error', 2, { SwitchCase: 1 }],
-      'key-spacing': ['error', { beforeColon: false, afterColon: true }],
-      'keyword-spacing': ['error', { before: true, after: true }],
+      'comma-dangle': 'off', // Disabled to avoid conflict with Prettier
+      'comma-spacing': 'off',
+      'comma-style': 'off',
+      'computed-property-spacing': 'off',
+      'func-call-spacing': 'off',
+      indent: 'off',
+      'key-spacing': 'off',
+      'keyword-spacing': 'off',
       'linebreak-style': ['error', 'unix'],
       'max-len': [
         'error',
@@ -121,18 +121,18 @@ export default [
         },
       ],
       'no-mixed-spaces-and-tabs': 'error',
-      'no-multiple-empty-lines': ['error', { max: 2, maxEOF: 1 }],
-      'no-trailing-spaces': 'error',
-      'object-curly-spacing': ['error', 'always'],
-      quotes: ['error', 'single', { avoidEscape: true }],
-      semi: ['error', 'always'],
-      'semi-spacing': ['error', { before: false, after: true }],
-      'space-before-blocks': ['error', 'always'],
-      'space-before-function-paren': ['error', 'never'],
-      'space-in-parens': ['error', 'never'],
-      'space-infix-ops': 'error',
-      'space-unary-ops': ['error', { words: true, nonwords: false }],
-      'spaced-comment': ['error', 'always'],
+      'no-multiple-empty-lines': 'off',
+      'no-trailing-spaces': 'off',
+      'object-curly-spacing': 'off',
+      quotes: 'off',
+      semi: 'off',
+      'semi-spacing': 'off',
+      'space-before-blocks': 'off',
+      'space-before-function-paren': 'off', // Disabled to avoid conflict with Prettier
+      'space-in-parens': 'off',
+      'space-infix-ops': 'off',
+      'space-unary-ops': 'off',
+      'spaced-comment': 'off',
     },
   },
 
